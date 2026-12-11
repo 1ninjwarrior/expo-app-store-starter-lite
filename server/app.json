@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Starter API",
+    "slug": "starter",
+    "web": {
+      "output": "server"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}

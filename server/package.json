@@ -1,0 +1,10 @@
+{
+  "name": "starter-api",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "dev": "../node_modules/.bin/expo start --port 8090 --lan",
+    "export": "../node_modules/.bin/expo export --platform web --no-ssg",
+    "serve": "../node_modules/.bin/expo serve --port 8090"
+  }
+}
